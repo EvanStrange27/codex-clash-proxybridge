@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex 远控与 Clash 系统代理"
+  short_description: "在 Windows 上用 ProxyBridge 修复 Codex 远控握手超时"
+  default_prompt: "使用 $codex-clash-proxybridge 检查并配置本机 Clash 系统代理和 Codex 远控，保留 TUN 现状，设置 ProxyBridge 登录时隐藏到托盘。"
